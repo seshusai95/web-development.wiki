@@ -19,3 +19,15 @@ Output
 
 ![](https://github.com/seshusai95/web-development/blob/master/assignment_3/Documentation/output_2.png)
 
+index1.html
+![](https://github.com/seshusai95/web-development/blob/master/assignment_3/Documentation/index1.PNG)
+
+index2.html
+![](https://github.com/seshusai95/web-development/blob/master/assignment_3/Documentation/index2.PNG)
+
+app.js
+![](https://github.com/seshusai95/web-development/blob/master/assignment_3/Documentation/app1.PNG)
+
+charts.js
+![](https://github.com/seshusai95/web-development/blob/master/assignment_3/Documentation/charts.PNG)
+
