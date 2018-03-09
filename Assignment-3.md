@@ -31,3 +31,5 @@ app.js
 charts.js
 ![](https://github.com/seshusai95/web-development/blob/master/assignment_3/Documentation/charts.PNG)
 
+Output
+![](https://github.com/seshusai95/web-development/blob/master/assignment_3/Documentation/seshu_out.PNG)
