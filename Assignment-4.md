@@ -42,6 +42,8 @@ Code snippets:
 
 Social Login:
 
+![](https://github.com/seshusai95/web-development/blob/master/asssignment_4/documentation/facebook_log.png)
+
 Home page:
 In this page we have three buttons settings, help and go back
 
